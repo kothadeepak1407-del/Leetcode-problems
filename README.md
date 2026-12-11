@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kothadeepak1407-del/Leetcode-problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/kothadeepak1407-del/Leetcode-problems/tree/master/2301-match-substring-after-replacement) |
+| [3983-subsequence-after-one-replacement](https://github.com/kothadeepak1407-del/Leetcode-problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -58,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/kothadeepak1407-del/Leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [3983-subsequence-after-one-replacement](https://github.com/kothadeepak1407-del/Leetcode-problems/tree/master/3983-subsequence-after-one-replacement) |
 <!---LeetCode Topics End-->
