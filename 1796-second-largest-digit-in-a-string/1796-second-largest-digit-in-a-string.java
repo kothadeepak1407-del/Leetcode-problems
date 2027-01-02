@@ -1,21 +1,23 @@
 class Solution {
     public int secondHighest(String s) {
-        int largest = -1;
-        int secondLargest = -1;
+        int topOne = -1;
+        int topTwo = -1;
 
-        for (int i = 0; i < s.length(); i++) {
-            char c = s.charAt(i);
-            if (Character.isDigit(c)) {
-                int d = c - '0';
-                if (d > largest) {
-                    secondLargest = largest;
-                    largest = d;
-                } else if (d < largest && d > secondLargest) {
-                    secondLargest = d;
-                }
+        for (int idx = 0; idx < s.length(); idx++) {
+            char symbol = s.charAt(idx);
+            if (!Character.isDigit(symbol)) {
+                continue;
+            }
+
+            int numeral = symbol - '0';
+            if (numeral > topOne) {
+                topTwo = topOne;
+                topOne = numeral;
+            } else if (numeral < topOne && numeral > topTwo) {
+                topTwo = numeral;
             }
         }
 
-        return secondLargest;
+        return topTwo;
     }
 }
